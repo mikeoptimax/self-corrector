@@ -1,4 +1,4 @@
-# self-corrector
+# 🔧 Self-Corrector
 
 **Make any OpenClaw agent learn from its mistakes and never repeat them.**
 
